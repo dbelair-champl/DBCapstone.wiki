@@ -5,5 +5,5 @@ Welcome to the DBCapstone wiki!
 ## dbelair-champl
 ***
 
-# Capstone Design (CCC-410)
+# [[Capstone Design (CCC-410)]]
 ***
