@@ -8,3 +8,4 @@ Ethical Hacking has always been a very interesting topic to me and it is the rea
 
 ## Topic Description
 ***
+(I am unsure of the specifics of the project because I have not spoken with Devin about it yet. Will update after meeting with him.)
