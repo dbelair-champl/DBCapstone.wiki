@@ -1,10 +1,9 @@
-# Mindmap***
+# Mindmap
+***
+
 ![](https://mindmup-export.s3.us-east-1.amazonaws.com/map.png/out/2740f7c039d111ec9178077f4cd83c57.map.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIASNCK5ADR7BHIAXGY%2F20211030%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20211030T223141Z&X-Amz-Expires=93600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEEYaCXVzLWVhc3QtMSJHMEUCIDKnJFsPadoCujJ4yR23JHXm5KaaDqOrnVCQOTaz%2Bc%2FDAiEAp0vxC4%2FRUxKw0YUxLUYAKVLWPQNF6UY7abPCQAtv1OkqngII3%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwxNjU1MTMzMzA5MTUiDIcF5FVSZ3YU5HQG2iryAUMTgPTIEjhVJhJq2kpI7LnWT9b6uNFLl6z3jGkFTXqg7Dpx35DXk4czLtooi7jI6nB5%2F542CyUzttHGGcKT7t9HV7sDEw7OmonDZZaP1ELN%2F61yUTzx3o0ZYIcsTNhzt3IJ2oNLpJusqoP6Se422D6iFBaQDJFR4Lxd%2BHXjQJiXBTGXtweujONBLZYW45CNWNfg5VCJFDF7E8mgeF6OGQWVUnDJ0K4479DCGaoqnRZ7RXk2CNj5WSVgIeUxFcML2Qt%2FWoLwzhxQIJXjj%2FjgJDU9jN9fLprs8LH3Whsw1JsoP66XxYDYNLf5as8vTuSUbz5nML7x9osGOpoBk1WQaER%2B9VXDcQi1XhUgHkC4hv4QPpNyApwkqg1zowyciCZ%2Bp4Dx2xUMkE5dDLOdIPdKfBwBuehUGHQjC55laNOkQD3P%2F4IusgnVBA8l8QG%2Bt1rmOufgQY83yzb8otfnoh425C6IgDd9tWxyCCXXjLgJDAFxaafTBaafPjBfztg%2BVOnhiD%2Bg1oLfOoB9Lr97qp17QX6P5hQJwg%3D%3D&X-Amz-Signature=f9368509bc32b0c17ecb41d15c6dc1faef6f14cc466cfb5c65184ba2ba108ac1&X-Amz-SignedHeaders=host&x-id=GetObject)
 
-# Overview
+# Mindmap Outline
 ***
-Do I still have to fill this out?
+## Targets
 
-## Topic Description
-***
-I already decided I want to make the targets for SEC-355.
