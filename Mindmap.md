@@ -11,6 +11,24 @@ Several of these will be made by the end of the project.
 
 ## CVEs
 ***
-Must use various different CVEs to demonstrate multiple ways that machines can be exploited
+Must use various different CVEs to demonstrate multiple ways that machines can be exploited.
 
-## 
+## Services
+***
+Will need to find different versions of services with vulnerabilities in them that can be exploited.
+
+## Building the vulnerable and attack machines
+***
+Will need to create VMs with different operating systems that will house a vulnerable service or be used to attack the vulnerable box from. I am familiar with most common Linux distributions and windows. Windows server might be more difficult to use.
+
+## Network
+***
+Each target will need to be on an isolated network.
+
+## Deployment
+***
+Will need base images of the target boxes that can be deployed after each class so they can be reset for the next class.
+
+## Ansible
+***
+Can be used for automated deployment. I am not particularly familiar with Ansible so this may be difficult.
