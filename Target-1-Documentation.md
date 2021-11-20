@@ -14,7 +14,7 @@ PhpMyadmin 4.8.1
 ## Build Steps
 First setup and network an Ubuntu Server VM. This will be the target machine that will contain the vulnerability on it. Next utilizing sudo permissions run the following command:
 
-Sudo apt-get install apache2
+> Sudo apt-get install apache2
 
 Using another machine we went to the target machine's IP and then once the Apache2 screen showed up we knew that the page worked. Next we ran the command:
 
