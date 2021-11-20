@@ -1,5 +1,4 @@
 # CVE-2018-12613
-***
 Software Used:
 
 Ubuntu Base image
@@ -13,7 +12,6 @@ Php 7.4
 PhpMyadmin 4.8.1
 
 ## Build Steps
-***
 First setup and network an Ubuntu Server VM. This will be the target machine that will contain the vulnerability on it. Next utilizing sudo permissions run the following command:
 
 Sudo apt-get install apache2
