@@ -12,7 +12,7 @@ Php 7.4
 
 PhpMyadmin 4.8.1
 
-### Build Steps
+## Build Steps
 ***
 First setup and network an Ubuntu Server VM. This will be the target machine that will contain the vulnerability on it. Next utilizing sudo permissions run the following command:
 
