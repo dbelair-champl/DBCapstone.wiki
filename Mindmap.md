@@ -7,4 +7,10 @@ Mindmap made with Mindmup [here](https://atlas.mindmup.com/2021/11/e9d51a804a271
 # Mindmap Outline
 ***
 ## Targets
+Several of these will be made by the end of the project.
 
+## CVEs
+***
+Must use various different CVEs to demonstrate multiple ways that machines can be exploited
+
+## 
