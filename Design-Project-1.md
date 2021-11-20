@@ -1,1 +1,11 @@
-[[Target 1 Documentation]]
+# Links:
+* [[Target 1 Documentation]]
+
+## Deliverables Statement:
+The end goal is to turn into the client a VM image that contains a vulnerability. Also being turned in is an ansible playbook to automatically install the machine on Vsphere, documentation on the installation and exploitation of the vulnerability and a Storyboard on the use case and layout of the vulnerability.
+
+## Objectives:
+* Make Target
+* Document Process
+* Use Case Storyboard
+* Automate Installation
