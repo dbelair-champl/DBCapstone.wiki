@@ -6,7 +6,7 @@
 The end goal is to turn into the client a VM image that I have constructed on my own. Overall the process should remain the same just a bit more refined as we would have established the end goal.
 
 ## Objectives
-* Make Target
+* [Make Target](https://github.com/dbelair-champl/DBCapstone/issues/7)
 * Document Process
 * Use Case Storyboard
 * Automate Installation
