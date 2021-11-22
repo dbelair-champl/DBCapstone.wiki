@@ -1,11 +1,15 @@
 # Concerns and Implications 1: Ethical Concerns and Implications
-Text goes here
+Ethics are a large part of this project since the class we are making vulnerable targets for is literally called Ethical Hacking. By creating these target boxes for the students in SEC-335 we give them a safe environment to learn about ethical hacking and the responsibilities associated with it. There is the risk that students taking this class with use the hacking knowledge gained from it irresponsibly and cause damage to companies or people with it. All of the software is open source and the vulnerabilities we are making target boxes for can definitely be found in the real world, so this could be a very real possibility if a student wanted to do it.
 
 ## Mitigation
-Text goes here
+The way to mitigate this issue is to emphasize the ethics of hacking and make sure students understand the consequences that can come from misusing it. Beyond that, there isn't much that can be done to mitigate this issue once students leave the classroom, but while they are learning we can mitigate it by giving them a controlled and isolated environment to practice and learn in.
 
 ## Sources
-Text goes here
+These articles discuss the consequences and effects that can come from using hacking skills irresponsibly and the ethics that need to be strongly enforced when teaching hacking.
+
+https://smallbusiness.chron.com/effects-computer-hacking-organization-17975.html
+
+https://www.pluralsight.com/blog/software-development/ethic-in-hacking
 
 ***
 
