@@ -10,3 +10,7 @@
 | |Reference for all the features on Kali Linux that could be useful since a lot of the attacker boxes will likely use Kali.|
 |5|[Building your own pentesting environment by Satyam Singh, INFOSEC, 2018.](https://resources.infosecinstitute.com/topic/building-your-own-pentesting-environment/)|
 | |Reference with a lot of helpful information on making vulnerable targets and pentesting environments.|
+|6|[Project 2 Vulnerability](https://www.exploit-db.com/exploits/40482)|
+| |The CVE page on exploitdb for the vulnerability I will use for Project 2.|
+|7|[Windows Privilege Escalation (Unquoted Service Path)](https://medium.com/@SumitVerma101/windows-privilege-escalation-part-1-unquoted-service-path-c7a011a8d8ae)|
+| |Very useful site for both a guideline and proof of concept showcasing how Unquoted Service Path vulnerabilities work and how to set one up.|
