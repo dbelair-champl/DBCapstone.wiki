@@ -9,4 +9,4 @@ The end goal is to turn into the client a VM image that I have constructed on my
 * [Make Target](https://github.com/dbelair-champl/DBCapstone/issues/7)
 * [Document Process](https://github.com/dbelair-champl/DBCapstone/issues/8)
 * [Use Case Storyboard](https://github.com/dbelair-champl/DBCapstone/issues/12)
-* Automate Installation
+* [Automate Installation](https://github.com/dbelair-champl/DBCapstone/issues/9)
