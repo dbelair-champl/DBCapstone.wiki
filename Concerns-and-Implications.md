@@ -1,4 +1,15 @@
-# Health and Safety Concerns
+# Concerns and Implications 2: Ethical Concerns and Implications
+Text goes here
+
+## Mitigation
+Text goes here
+
+## Sources
+Text goes here
+
+***
+
+# Concerns and Implications 2: Health and Safety Concerns
 As we have seen more and more frequently in the news, many hospitals are highly susceptible to hackers. A hospital losing access to its computers due to a ransomware attack or similar hacks can greatly affect the health and safety of its patients. Since our capstone is about making vulnerable target servers to teach students about ethical hacking this project does have the health and safety concern of a student taking their knowledge learned from this course and using it unethically and irresponsibly to compromise a hospital and force them to pay a ransom or risk their patients dying.
 
 ## Mitigation
