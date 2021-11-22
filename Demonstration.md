@@ -1,0 +1,1 @@
+A demonstration of the progress and how the CVE works, what the documentation looks like and what the Storyboard applies to the cve. It will be a video shown to Devin and accompanied by the actual machine afterwards. This will be used as a "Current state" check in to be performed to demonstrate to Devin how things work.
