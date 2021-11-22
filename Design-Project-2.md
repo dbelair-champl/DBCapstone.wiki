@@ -3,6 +3,10 @@
 * [[Project 2 Board]]
 
 ## Deliverables Statement
-
+The end goal is to turn into the client a VM image that I have constructed on my own. Overall the process should remain the same just a bit more refined as we would have established the end goal.
 
 ## Objectives
+* Make Target
+* Document Process
+* Use Case Storyboard
+* Automate Installation
