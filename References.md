@@ -10,7 +10,9 @@
 | |Reference for all the features on Kali Linux that could be useful since a lot of the attacker boxes will likely use Kali.|
 |5|[Building your own pentesting environment by Satyam Singh, INFOSEC, 2018.](https://resources.infosecinstitute.com/topic/building-your-own-pentesting-environment/)|
 | |Reference with a lot of helpful information on making vulnerable targets and pentesting environments.|
-|6|[Fitbit Connect Service - Unquoted Service Path Privilege Escalation, Ross Marks 2016.](https://www.exploit-db.com/exploits/40482)|
+|6|[Getting Started: Writing Your First Playbook by John Lieske, Red Hat 2017.](https://www.ansible.com/blog/getting-started-writing-your-first-playbook)
+| |Helpful guide for setting up an Ansible playbook to be used for the automated resetting feature for the target server.
+|7|[Fitbit Connect Service - Unquoted Service Path Privilege Escalation, Ross Marks 2016.](https://www.exploit-db.com/exploits/40482)|
 | |The CVE page on exploitdb for the vulnerability I will use for Project 2.|
-|7|[Windows Privilege Escalation Part1(Unquoted Service Path), Sumit Verma 2019.](https://medium.com/@SumitVerma101/windows-privilege-escalation-part-1-unquoted-service-path-c7a011a8d8ae)|
+|8|[Windows Privilege Escalation Part1(Unquoted Service Path), Sumit Verma 2019.](https://medium.com/@SumitVerma101/windows-privilege-escalation-part-1-unquoted-service-path-c7a011a8d8ae)|
 | |Very useful site for both a guideline and proof of concept showcasing how Unquoted Service Path vulnerabilities work and how to set one up.|
