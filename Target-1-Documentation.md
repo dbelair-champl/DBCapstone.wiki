@@ -85,7 +85,7 @@ Then the target should be accessible at /phpmyadmin!
 ![](https://github.com/richnadeau/Capstone/raw/main/CVE-2018-12613/Screenshots/phpmyadminwebpage.PNG?raw=true)
 
 
-##Exploitation Steps
+## Exploitation Steps
 
 First fire up Metasploit as you normally would on a Kali VM on the same network with the following commands:
 
