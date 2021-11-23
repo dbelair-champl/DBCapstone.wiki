@@ -35,7 +35,6 @@ Back in the Windows Security App, scroll further down on the Virus & threat prot
 _Insert step about enabling remote shutdowns._
 
 ## Exploitation Steps
-_Reorder Exploitation steps, the attacker needs to find out what the next folder is after the one with user write access to know what to name the payload_
 
 On the Kali attacker VM, open a console and SSH into the windows box using the pre-cracked gandalf user credentials:
 
