@@ -50,7 +50,7 @@ On the Kali attacker VM, open a console and SSH into the windows box using the p
 
 After remoting into the Windows 10 box, locate the unquoted service path vulnerability with the command:
 
-`wmic service get name,pathname,displayname,startmode | findstr /i auto | findstr /i /v "C:\Windows\\" | findstr /i /v """`
+~~`wmic service get name,pathname,displayname,startmode | findstr /i auto | findstr /i /v "C:\Windows\\" | findstr /i /v """`~~ (Could not make `wmic` command to work on a user level account remotely. Will leave breadcrumbs in the storyboard for the attacker on the rough area to look for the vulneability and then they can use either the `dir` or `icacls` commands to find the vulnerable application without the use of `wmic`)
 
 It should return: `"Wise Boot Assistant"           "C:\Program Files (x86)\Wise\Wise Care 365\BootTime.exe"`
 
