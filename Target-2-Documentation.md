@@ -70,9 +70,9 @@ Now that the write access folder has been located, check what the contents of th
 
 `dir "C:\Program Files (x86)\Wise`
 
-This should return with the contents of the _"\Wise"_ folder which should be another folder _"\Wise Care 365"_
+This should return with the contents of the `"\Wise"` folder which should be another folder `"\Wise Care 365"`
 
-In order for the unquoted service path to execute our payload, the payload will need to be called Wise.exe because it will check for the _"\Wise Care 365"_ folder but then find Wise the executable first and run it.
+In order for the unquoted service path to execute our payload, the payload will need to be called Wise.exe because it will check for the `"\Wise Care 365"` folder but then find Wise the executable first and run it.
 
 Open a new Kali console as root, navigate to the directory "/var/www/html" and run the command:
 
