@@ -79,6 +79,6 @@ This will have the kali box listen and wait to hear something on the 1337 port w
 
 This will restart the Windows 10 server and when it boots back up it will try to start the Wise Care service, but it will run into the Revers Shell Payload first and execute it with system level permissions. Look back at the other command prompt and it will now look something like this:
 
-_Add image here_
+![](https://raw.githubusercontent.com/dbelair-champl/DBCapstone/main/unquoted%20service%20path.PNG)
 
 The Unquoted Service Path exploitation has been successfully completed and you now have complete SYSTEM level access to the entire Windows 10 Server.
