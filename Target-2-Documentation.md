@@ -15,3 +15,6 @@ Next download the Wise Care Cleaner installer from [here](https://www.exploit-db
 Now that the users group write access to the folder create a base level user account by running the following command:
 
 `net user gandalf gl@mdr1ng /add`
+
+This is the vulnerable user level account the attackers will remote into. (Students have already cracked Gandalf's account in a previous lab.
+
