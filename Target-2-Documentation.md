@@ -1,7 +1,9 @@
 # CVE 50038 
 Software Used:
 
-Windows 10
+Windows 10 base image
+
+Kali Linux base image
 
 Wise Care 365.5.6.7.568
 
