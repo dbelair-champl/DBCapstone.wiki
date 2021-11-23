@@ -86,6 +86,7 @@ Then the target should be accessible at /phpmyadmin!
 
 
 ##Exploitation Steps
+
 First fire up Metasploit as you normally would on a Kali VM on the same network with the following commands:
 
 `sudo service postgresql start`
