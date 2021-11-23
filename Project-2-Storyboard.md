@@ -1,5 +1,5 @@
 You have heard rumors of a Dunedain Ranger called "Strider" that is staying at the Inn of the Prancing Pony in Brie and he may have information concerning the hobbits that bear Lord Sauron's ring! Rumor also has it that Strider is quite a gamer and has set up a gaming PC on the Prancing Pony's network. 
 
-He recently installed some new software to manage cleaning his gaming PC to keep smaller programs from taking up storage or too much RAM while he's gaming. However, unbeknownst to him, this software is vulnerable and has an Unquoted Service Path weakness in it!
+He recently installed some new software to manage cleaning his gaming PC to keep smaller programs from taking up storage or too much RAM while he's gaming. However, unbeknownst to him, this software is vulnerable and has an Unquoted Service Path weakness in it! Poke around at the program files on his computer to try to find the vulnerable service!
 
 Strider has been know to invite the wizard Gandalf over to game with him from time to time. Try using the gandalf account credentials you found on the NAN-CURUNIR server to see if you can get into Strider's gaming PC and escalate privileges to find some juicy deets on both him and the hobbits!
