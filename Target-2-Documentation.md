@@ -32,7 +32,11 @@ By creating the payload in this directory it can be downloaded onto the windows 
 
 Back in the Windows Security App, scroll further down on the Virus & threat protection settings page until you get to Exclusions. Select "Add or remove exclusions" then "+ Add an exclusion" and navigate to "C:\Program Files (x86)\Wise\" and select Wise.exe. Now Windows security will not automatically delete this file when the attacker tries to put it on the Windows 10 box. Manually delete Wise.exe so it will not be there when the attacker attempts this exploit.
 
-_Insert step about enabling remote shutdowns._
+Lastly, the gandalf user account will need to have permissions for remote shutdown. To enable this press the windows key + r to open run aned enter:
+
+`secpol.msc`
+
+This will open Local Security Policies. Expand the local policies folder and open the User Rights Assignment folder. Scroll through to find the policy "force shutdown from a remote system". Select this policy and add a user. Enter PRANCING-PONY\gandalf and hit ok. Restart the Windows 10 server and the gandalf user account will now be able to remotely restart it.
 
 ## Exploitation Steps
 
