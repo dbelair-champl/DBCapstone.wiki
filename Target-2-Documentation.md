@@ -32,6 +32,8 @@ By creating the payload in this directory it can be downloaded onto the windows 
 
 Back in the Windows Security App, scroll further down on the Virus & threat protection settings page until you get to Exclusions. Select "Add or remove exclusions" then "+ Add an exclusion" and navigate to "C:\Program Files (x86)\Wise\" and select Wise.exe. Now Windows security will not automatically delete this file when the attacker tries to put it on the Windows 10 box. Manually delete Wise.exe so it will not be there when the attacker attempts this exploit.
 
+_Insert step about enabling remote shutdowns._
+
 ## Exploitation Steps
 
 
