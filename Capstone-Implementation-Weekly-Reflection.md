@@ -1,3 +1,3 @@
-*Week 1 (1/17-1/23) *-
+**Week 1 (1/17-1/23)**- Met with Devin and the other Targetting Capstoners. I have selected Log4j as my exploit for sprint 1. Researched Log4j but had a hard time finding useful resources for replicating the exploit and finding the vulnerable software. Did not begin building the target server yet.
 
-**Week 2 (1/24-1/30) **-
+**Week 2 (1/24-1/30)** - Met with Devin again, he suggested I look on Youtube for videos on replicating the exploit. Found a good youtube video on Log4j and began setting up the basics of the target server VM.
