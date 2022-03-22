@@ -6,7 +6,7 @@
 
 **Week 4 (2/7-2/13)** - Made good progress on researching how to host your own Minecraft Server. I think I almost have it down and will be able to test the remote log4j exploit soon! The only issue I'm still having I think is due to the hardware limitations of the Windows 10 VM but with a little more research and a few tweaks I should be able to get the server functional enough for the lab.
 
-**Week 5 (2/14-2/20)** - I have a Minecraft Server set up on the Windows 10 VM, however I can only get it to run for about 5 minutes before it crashes which makes the exploit difficult to replicate and automate. 
+**Week 5 (2/14-2/20)** - I have a Minecraft Server set up on the Windows 10 VM, however I can only get it to run for about 5 minutes before it crashes which makes the exploit difficult to replicate and automate. The problem might be caused by not allocating enough RAM when I created the windows 10 VM. I may have to create another VM with more beef to it and reinstall everything.
 
 **Week 6 (2/21-2/27)** -
 
