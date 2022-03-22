@@ -14,6 +14,6 @@
 
 **Week 8 (3/7-3/13)** - Began Working on Sprint 3. I have selected an exploit involving Razer Synapse, the software used for managing Razer hardware like Mice and Keyboards. The exploit is a remote file execution done using a portion of Razer Synapse, Razer Chroma SDK Server. This will be a very interesting exploit for me to build a target for since I have a Razer mouse and have Razer Synapse installed on my personal computer.
 
-**Week 9 (3/21-3/27)** - I have set up the base Windows 10 box that would host the vulnerable version of Razer Chroma SDK Server, however I discovered that it is impossible to get old versions of Razer software so I have to shift gears to a new vulnerability.
+**Week 9 (3/21-3/27)** - I have set up the base Windows 10 box that would host the vulnerable version of Razer Chroma SDK Server, however I discovered that it is impossible to get old versions of Razer software so I have to shift gears to a new vulnerability. I have decided to go with an arbitrary file overwrite vulnerability in Trend Microdeep Security Agent 11. I am disappointed I could not do the Razer exploit because it is a software I am familiar with and I know nothing about this Security Agent software, but doing an arbitrary file overwrite exploit is interesting to me because I have not seen one before.
 
 **Week 10 (3/28-4/3)** - 
