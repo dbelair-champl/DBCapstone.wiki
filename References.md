@@ -16,4 +16,5 @@
 | |The CVE page on exploitdb for the vulnerability I will use for Project 2.|
 |8|[Windows Privilege Escalation Part1(Unquoted Service Path), Sumit Verma 2019.](https://medium.com/@SumitVerma101/windows-privilege-escalation-part-1-unquoted-service-path-c7a011a8d8ae)|
 | |Very useful site for both a guideline and proof of concept showcasing how Unquoted Service Path vulnerabilities work and how to set one up.|
-|9|
+|9| [Trend Micro Deep Security Agent 11 - Arbitrary File Overwrite, ExploitDB 2019.](https://www.exploit-db.com/exploits/47751)
+| | Sprint 3 Exploit CVE Page.
