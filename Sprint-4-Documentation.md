@@ -4,4 +4,6 @@
 [Linux Privilege Escalation - Docker Group](https://www.youtube.com/watch?v=pRBj2dm4CDU)
 
 ## Setup
+* Obtain an Ubuntu VM ISO and set up the Ubuntu box that will host Docker with it.
+* Install Docker on the Ubuntu VM.
 *
