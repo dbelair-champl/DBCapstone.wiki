@@ -8,7 +8,7 @@
 
 **Week 5 (2/14-2/20)** - I have a Minecraft Server set up on the Windows 10 VM, however I can only get it to run for about 5 minutes before it crashes which makes the exploit difficult to replicate and automate. The problem might be caused by not allocating enough RAM when I created the windows 10 VM. I may have to create another VM with more beef to it and reinstall everything.
 
-**Week 6 (2/21-2/27)** -
+**Week 6 (2/21-2/27)** - I have found an arbitrary file read exploit in Grafana version 8.3.0 that looks interesting to use for my Sprint 2 exploit. I have begun researching Grafana and how to replicate the exploit and I have set up the Base VMs for the exploit. Next week I will begin replicating the exploit.
 
 **Week 7 (2/28-3/6)** -
 
