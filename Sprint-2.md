@@ -1,8 +1,8 @@
 ## Deliverable Statement
-* For this vulnerability I will be creating a new vulnerable target box for *Insert Exploit Here*.
+* For this vulnerability I will be creating a new vulnerable target box for a Directory Traversal and Arbitrary File Read exploit in Grafana 8.3.0.
 
 ## Objectives
-* Build the target box that will host *Vulnerable Software*.
+* Build the target box that will host Grafana.
 * Successfully replicate the exploit.
 * Automate with Ansible.
 * Deploy
