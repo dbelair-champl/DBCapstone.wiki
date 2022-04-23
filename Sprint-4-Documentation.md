@@ -8,4 +8,9 @@
 ## Setup
 * Obtain an Ubuntu VM ISO and set up the Ubuntu box that will host Docker with it.
 * Install Docker on the Ubuntu VM.
-*
+* Create a low privilege account without sudo access in the Docker group on the Ubuntu VM (lowpriv_elf).
+* Install SSH on the Ubuntu VM.
+* Setup a Kali VM on the same network as the Ubuntu VM.
+
+## Execution
+* From the Kali VM, SSH into the lowpriv account on the Ubuntu VM.
