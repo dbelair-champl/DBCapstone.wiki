@@ -13,6 +13,7 @@
 > * Add the docker GPG key. `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
 > * Add the docker repository. `sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"`
 > * Update the apt cache. `sudo apt-get update`
+> * See what versions are available to install. `sudo apt-cache madison docker-ce`
 > * Install the older version of docker. `sudo apt-get install docker-ce=5:20.10.1~3-0~ubuntu-focal docker-ce-cli=5:20.10.1~3-0~ubuntu-focal containerd.io`
 > * Ensure Docker was installed and is the older version. `docker -v`
 * Create a low privilege account without sudo access in the Docker group on the Ubuntu VM (lowpriv_elf).
