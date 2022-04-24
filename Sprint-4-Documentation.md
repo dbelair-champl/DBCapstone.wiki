@@ -7,9 +7,19 @@
 
 ## Setup
 * Obtain an Ubuntu VM ISO and set up the Ubuntu box that will host Docker with it.
-* Go to https://download.docker.com/linux/ubuntu/dists/focal/pool/stable/amd64/ and download and install `containerd.io_1.3.9-1_amd64.deb`, `docker-ce-cli_20.10.2~3-0~ubuntu-focal_amd64.deb`, and `docker-ce_20.10.2~3-0~ubuntu-focal_amd64.deb`.
+* Install an older version of Docker that is vulnerable to the exploit.
+> * Uninstall any versions of docker that are already on the Ubuntu VM. `sudo apt remove docker docker-engine docker.io`
+> * Install packages to let apt install packages over HTTPS. `sudo apt install apt-transport-https ca-certificates curl software-properties-common`
+> * Add the docker GPG key. `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
+> * Add the docker repository. `sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"`
+> * Update the apt cache. `sudo apt-get update`
+> * Install the older version of docker. `sudo apt-get install docker-ce=5:20.10.1~3-0~ubuntu-focal docker-ce-cli=5:20.10.1~3-0~ubuntu-focal containerd.io`
+> * Ensure Docker was installed and is the older version. `docker -v`
 * Create a low privilege account without sudo access in the Docker group on the Ubuntu VM (lowpriv_elf).
 * Install SSH on the Ubuntu VM.
+> * Download and install SSH. `sudo apt-get install openssh-server`
+> * Enable SSH. `sudo systemctl enable ssh`
+> * Start SSH. `sudo systemctl start ssh`
 * Setup a Kali VM on the same network as the Ubuntu VM.
 
 ## Execution
