@@ -26,7 +26,7 @@
 ## Execution
 * From the Kali VM, SSH into the lowpriv account on the Ubuntu VM.
 * `docker run -v /:/mnt -it alpine`
-* cd to mnt and ls to see that it contains the root file system of the host system that has been volume mounted.
-* `vi /etc/shadow` edit the /etc/shadow file and delete the password field of root so that there is no password set.
+* Inside the docker container you just created if you `ls` you will see the root file system of the container, but if you `cd` into `mnt` and `ls` you will see that it contains the root file system of the host system which has been volume mounted.
+* `vi /mnt/etc/shadow` edit the /etc/shadow file of the host system and delete the password field of root so that there is no password set.
 * Save your changes to /etc/shadow and exit the docker container to go back to lowpriv_elf@ubuntu.
 * `su - root` and you should able to elevate to root from lowpriv_elf because there is no root password.
