@@ -2,7 +2,8 @@
 * For this sprint I will be creating a vulnerable target box to house a Minecraft server for an arbitrary code execution exploit using log4j.
 
 ## Objectives
-* Build the target Linux box that will house the Minecraft server for the exploit.
+* Build the target box that will house the Minecraft server for the exploit.
+* Setup the attacker kali box that is hosting an ldap and apache server for the exploit.
 * Successfully Replicate the Log4j exploit.
 * Automate with Ansible.
 * Deploy.
