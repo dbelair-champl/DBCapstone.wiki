@@ -25,4 +25,4 @@ Welcome to the DBCapstone wiki!
 
 ### Other
 ***
-* [[Capstone Weekly Reflection]]
+* [[Capstone Implementation Weekly Reflection]]
