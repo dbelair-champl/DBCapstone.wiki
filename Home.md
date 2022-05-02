@@ -15,7 +15,7 @@ Welcome to the DBCapstone wiki!
 Design Project were the first projects I took on during the first semester of capstone which I worked on while getting a feel for and learning more about my Capstone Project.
 ***
 * [[Design Project 1]]
-* [[Design Project 2]]
+* [[Design Project 2 - Wise Care Cleaner]]
 
 ## Sprints
 Sprints were the projects from the second semester of capstone which were each completed in half the time of a Design Project which was manageable because of how much more I knew about doing my Capstone Project by that point.
