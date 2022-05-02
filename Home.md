@@ -2,7 +2,7 @@ Welcome to the DBCapstone wiki!
 # dbelair-champl's Capstone Wiki
 ***
 
-# Capstone Design (CCC-410)
+# Capstone Design (CCC-410 & CCC-412)
 ***
 ## Capstone Topic Ideas
 ***
