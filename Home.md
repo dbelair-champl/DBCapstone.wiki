@@ -14,7 +14,7 @@ Welcome to the DBCapstone wiki!
 ## Design Projects
 Design Project were the first projects I took on during the first semester of capstone which I worked on while getting a feel for and learning more about my Capstone Project. Design Project 1 was a group effort, but Design Project 2 I completed on my own.
 ***
-* [[Design Project 1]]
+* [[Design Project 1 - PhpMyadmin (Group)]]
 * [[Design Project 2 - Wise Care Cleaner]]
 
 ## Sprints
