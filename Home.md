@@ -27,4 +27,7 @@ Sprints were the projects from the second semester of capstone which were each c
 
 ### Other
 ***
+* [[Abstract Problem and Purpose]]
+* [[Background and History]]
+* [[Mindmap]]
 * [[Capstone Implementation Weekly Reflection]]
