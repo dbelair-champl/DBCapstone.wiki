@@ -1,5 +1,5 @@
-### Home Page
-[[Home]]
+### [[Home]]
+* [[Creating Targets for SEC 335-01]]
 
 ### Design Projects
 * [[Design Project 1 - PhpMyadmin (Group)]]
@@ -10,3 +10,11 @@
 * [[Sprint 2 - Grafana]]
 * [[Sprint 3 - Trend Micro Deep Security Agent 11]]
 * [[Sprint 4 - Docker]]
+
+### Other
+* [[Abstract Problem and Purpose]]
+* [[Background and History]]
+* [[Mindmap]]
+* [[Concerns and Implications]]
+* [[Capstone Implementation Weekly Reflection]]
+* [[References]]
