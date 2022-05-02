@@ -12,16 +12,18 @@ Welcome to the DBCapstone wiki!
 * [[Creating Targets for SEC 335-01]]
 
 ## Design Projects
+Design Project were the first projects I took on during the first semester of capstone which I worked on while getting a feel for and learning more about my Capstone Project.
 ***
 * [[Design Project 1]]
 * [[Design Project 2]]
 
 ## Sprints
+Sprints were the projects from the second semester of capstone which were each completed in half the time of a Design Project which was manageable because of how much more I knew about doing my Capstone Project by that point.
 ***
-* [[Sprint 1]]
-* [[Sprint 2]]
-* [[Sprint 3]]
-* [[Sprint 4]]
+* [[Sprint 1 - Log4j]]
+* [[Sprint 2 - Grafana]]
+* [[Sprint 3 - Trend Micro Deep Security Agent 11]]
+* [[Sprint 4 - Docker]]
 
 ### Other
 ***
