@@ -22,3 +22,7 @@ Welcome to the DBCapstone wiki!
 * [[Sprint 2]]
 * [[Sprint 3]]
 * [[Sprint 4]]
+
+### Other
+***
+* [[Capstone Weekly Reflection]]
