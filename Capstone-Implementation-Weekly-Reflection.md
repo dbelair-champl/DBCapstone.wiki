@@ -10,7 +10,7 @@
 
 **Week 6 (2/21-2/27)** - I have found an arbitrary file read exploit in Grafana version 8.3.0 that looks interesting to use for my Sprint 2 exploit. I have begun researching Grafana and how to replicate the exploit and I have set up the Base VMs for the exploit. Next week I will begin replicating the exploit.
 
-**Week 7 (2/28-3/6)** -
+**Week 7 (2/28-3/6)** - I decided to do another privilege escalation exploit instead of Grafana. I have chose to do a Windows PrivEsc using SeBackupPrivilege. Set up the base VM for the exploit. Successfully replicated the exploit. Completed documentation for setup and execution of the exploit. Wrote a brief storyboard for the exploit. Still need to automate with ansible and deploy it.
 
 **Week 8 (3/7-3/13)** - Began Working on Sprint 3. I have selected an exploit involving Razer Synapse, the software used for managing Razer hardware like Mice and Keyboards. The exploit is a remote file execution done using a portion of Razer Synapse, Razer Chroma SDK Server. This will be a very interesting exploit for me to build a target for since I have a Razer mouse and have Razer Synapse installed on my personal computer.
 
