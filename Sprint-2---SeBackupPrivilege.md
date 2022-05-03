@@ -12,4 +12,6 @@
 ## Tasks
 * [Sprint 2 Project Board](https://github.com/dbelair-champl/DBCapstone/projects/7)
 
+* [[Sprint 2 Storyboard]]
+
 * [[Sprint 2 Documentation]]
