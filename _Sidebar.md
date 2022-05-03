@@ -7,7 +7,7 @@
 
 ### Sprints
 * [[Sprint 1 - Log4j]]
-* [[Sprint 2 - Grafana]]
+* [[Sprint 2 - SeBackupPrivelege]]
 * [[Sprint 3 - Trend Micro Deep Security Agent 11]]
 * [[Sprint 4 - Docker]]
 
