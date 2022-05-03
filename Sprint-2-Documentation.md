@@ -30,7 +30,7 @@
 > `pip3 install pypykatz`
 ## Execution
 * On the Kali box, use evil-winrm to get into the Windows 10 box.
-> `evil-winrm -i _Windows 10 IP Address_ -u arwen_svc -p "Vilya123`
+> `evil-winrm -i _Windows 10 IP Address_ -u arwen_svc -p "Vilya123"`
 * In evil-winrm check that you have SeBackupPrivilege.
 > `whoami /priv`
 * With this privilege we can read and access any file on the entire Windows 10 system. Make a new directory and cd into it.
