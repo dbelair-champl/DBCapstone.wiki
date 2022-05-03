@@ -1,8 +1,8 @@
 ## Deliverable Statement
-* For this vulnerability I will be creating a new vulnerable target box for a Directory Traversal and Arbitrary File Read exploit in Grafana 8.3.0.
+* For this vulnerability I will be creating a new vulnerable Windows10 Box for a privilege escalation exploit using SeBackupPrivelege.
 
 ## Objectives
-* Build the target box that will host Grafana.
+* Build the target Windows 10 box.
 * Successfully replicate the exploit.
 * Automate with Ansible.
 * Deploy
