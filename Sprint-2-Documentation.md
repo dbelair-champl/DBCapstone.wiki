@@ -24,7 +24,10 @@
 > `Test-Privilege' -Identity arwen_svc -Privilege SeBackupPrivilege`
 ### Kali Setup
 * Obtain a Kali VM and create the attacker box for this exploit.
-
+* Install evil-winrm with gem
+> `sudo gem install evil-winrm`
+* Install pypykatz with pip.
+> `pip3 install pypykatz`
 ## Execution
 * On the Kali box, use evil-winrm to get into the Windows 10 box.
 > `evil-winrm -i _Windows 10 IP Address_ -u arwen_svc -p "Vilya123`
