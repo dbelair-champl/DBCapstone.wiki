@@ -17,7 +17,7 @@ Design Project were the first projects I took on during the first semester of ca
 ## Sprints
 Sprints were the projects from the second semester of capstone which were each completed in half the time of a Design Project which was manageable because of how much more I knew about doing my Capstone Project by that point. For each sprint I constructed a new target server with a different vulnerability by myself.
 ***
-* [[Sprint 1 - Log4j]]
+* [[Sprint 1 - AlwaysInstallElevated]]
 * [[Sprint 2 - SeBackupPrivilege]]
 * [[Sprint 3 - Trend Micro Deep Security Agent 11]]
 * [[Sprint 4 - Docker]]
