@@ -1,8 +1,8 @@
 ## Deliverable Statement
-* For this sprint I will be creating a vulnerable target box to be used for a privilege escalation exploit using Windows AlwaysInstallEnabled feature.
+* For this sprint I will be creating a vulnerable target box to be used for a privilege escalation exploit using Windows AlwaysInstallElevated feature.
 
 ## Objectives
-* Build the target box that will have the AlwaysInstallEnabled feature active.
+* Build the target box that will have the AlwaysInstallElevated feature enabled.
 * Setup the attacker kali box that will be used to perform the exploit.
 * Successfully replicate the AlwaysInstallElevated privilege escalation exploit.
 * Automate with Ansible.
