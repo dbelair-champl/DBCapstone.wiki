@@ -1,10 +1,10 @@
 ## Deliverable Statement
-* For this sprint I will be creating a vulnerable target box to house a Minecraft server for an arbitrary code execution exploit using log4j.
+* For this sprint I will be creating a vulnerable target box to be used for a privilege escalation exploit using Windows AlwaysInstallEnabled feature.
 
 ## Objectives
-* Build the target box that will house the Minecraft server for the exploit.
-* Setup the attacker kali box that is hosting an ldap and apache server for the exploit.
-* Successfully Replicate the Log4j exploit.
+* Build the target box that will have the AlwaysInstallEnabled feature active.
+* Setup the attacker kali box that will be used to perform the exploit.
+* Successfully replicate the AlwaysInstallElevated privilege escalation exploit.
 * Automate with Ansible.
 * Deploy.
 * Document.
