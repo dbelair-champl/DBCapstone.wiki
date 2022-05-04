@@ -6,7 +6,7 @@
 * [[Design Project 2 - Wise Care Cleaner]]
 
 ### Sprints
-* [[Sprint 1 - Log4j]]
+* [[Sprint 1 - AlwaysInstallElevated]]
 * [[Sprint 2 - SeBackupPrivilege]]
 * [[Sprint 3 - Trend Micro Deep Security Agent 11]]
 * [[Sprint 4 - Docker]]
